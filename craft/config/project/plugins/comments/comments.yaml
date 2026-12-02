@@ -1,4 +1,4 @@
 edition: standard
 enabled: true
-licenseKey: WZ3405TFGVFL125KWB5LOTQI
+licenseKey: $COMMENTS_LICENSE_KEY
 schemaVersion: 4.0.11

@@ -2,10 +2,10 @@
   "minimum-stability": "dev",
   "prefer-stable": true,
   "require": {
-    "craftcms/cms": "^5.12.1",
+    "craftcms/cms": "^5.12.5",
     "putyourlightson/craft-datastar": "^1.0.5",
     "putyourlightson/craft-sprig": "^3.7.3",
-    "verbb/comments": "^4.0.0",
+    "verbb/comments": "^4.1.0",
     "vlucas/phpdotenv": "^5.4.0"
   },
   "config": {
